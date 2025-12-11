@@ -1,0 +1,22 @@
+[dotenv@17.2.3] injecting env (7) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Initializing DB pool with: { host: 'localhost', user: 'root', database: 'mynotes_db' }
+✅ Server is running on http://localhost:5000
+   API at http://localhost:5000/api
+   CORS enabled for http://localhost:3000
+Register request: { email: 'user_for_fix2@example.com', password: '***' }
+Getting database connection...
+Connection acquired
+Register request: { email: 'edric@gmail.com', password: '***' }
+Getting database connection...
+Connection acquired
+Register request: { email: 'edric@gmail.com', password: '***' }
+Getting database connection...
+Connection acquired
+Register request: { email: 'edric1234@gmail.com', password: '***' }
+Getting database connection...
+Register request: { email: 'edric1234@gmail.com', password: '***' }
+Getting database connection...
+Register request: { email: 'edric1234@gmail.com', password: '***' }
+Getting database connection...
+Connection acquired
